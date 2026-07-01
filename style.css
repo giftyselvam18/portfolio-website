@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;font-family:'Poppins',sans-serif}
+body{background:#f5f7fa;color:#333;line-height:1.6}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+section{padding:80px 10%}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:2.2rem;margin-bottom:10px}
+header{position:fixed;top:0;left:0;width:100%;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.1);z-index:1000}
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:18px 10%}
+.logo h2{color:#2563eb}
+.nav-menu{display:flex;list-style:none;gap:20px}
+.nav-menu a{padding:8px 0}
+.nav-menu a:hover{color:#2563eb}
+.home{min-height:100vh;display:flex;align-items:center;justify-content:space-between;gap:40px;margin-top:60px}
+.home-text h1{font-size:3.5rem}
+.home-text h2{color:#10b981;margin:10px 0}
+.home-text p{margin:20px 0}
+.btn,.btn2,.project-btn,.resume-btn,.contact-form button{
+display:inline-block;padding:12px 24px;border-radius:8px;color:#fff;background:#2563eb;border:none;cursor:pointer;transition:.3s}
+.btn2{background:#10b981}
+.project-btn,.resume-btn{background:#0ea5e9}
+.btn:hover,.btn2:hover,.project-btn:hover,.resume-btn:hover,.contact-form button:hover{transform:translateY(-2px)}
+.social-icons a,.contact-social a,.footer-social a{
+display:inline-flex;width:42px;height:42px;align-items:center;justify-content:center;border-radius:50%;
+background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.1);margin-right:10px}
+.home-image img,.about-image img{width:360px;height:360px;border-radius:50%;object-fit:cover;box-shadow:0 8px 20px rgba(0,0,0,.15)}
+.about-container,.contact-container,.footer-container{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:20px}
+table th,table td{padding:10px;border:1px solid #ddd;text-align:left}
+.education-container,.skills-container,.services-container,.achievement-container,
+.projects-container,.certificate-container,.gallery-container,.testimonial-container{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.education-card,.skill-card,.service-card,.achievement-card,.project-card,
+.certificate-card,.testimonial-card,.resume-box,.experience-box,.faq-item{
+background:#fff;padding:24px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.08);transition:.3s}
+.education-card:hover,.skill-card:hover,.service-card:hover,.achievement-card:hover,
+.project-card:hover,.certificate-card:hover,.testimonial-card:hover,.faq-item:hover{
+transform:translateY(-5px)}
+.skill-card,.service-card,.certificate-card{text-align:center}
+.skill-card i,.service-card i,.certificate-card i{font-size:2rem;color:#2563eb;margin-bottom:12px}
+.project-card img{border-radius:10px}
+.project-content{padding-top:15px}
+.gallery-container img{border-radius:10px}
+.contact-form input,.contact-form textarea{
+width:100%;padding:12px;margin-bottom:15px;border:1px solid #ccc;border-radius:8px}
+footer{background:#111827;color:#fff;padding:50px 10% 20px}
+.footer-links ul{list-style:none}
+.footer-links li{margin:10px 0}
+.footer-links a:hover,.footer-social a:hover{color:#60a5fa}
+hr{margin:30px 0;border:none;border-top:1px solid #374151}
+.copyright{text-align:center}
+@media (max-width:768px){
+.navbar{flex-direction:column}
+.nav-menu{flex-wrap:wrap;justify-content:center}
+.home,.about-container,.contact-container,.footer-container{grid-template-columns:1fr;display:grid}
+.home-image img,.about-image img{width:260px;height:260px;margin:auto}
+.home-text h1{font-size:2.5rem}
+section{padding:70px 6%}
+}
